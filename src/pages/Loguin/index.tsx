@@ -13,8 +13,8 @@ export function Login({ onLoginSuccess }: LoginProps) {
   function handleSubmit(event: React.FormEvent) {
     event.preventDefault();
 
-    const mockUser = 'admin';
-    const mockPassword = '123456';
+    const mockUser = 'demo';
+    const mockPassword = '123';
 
     if (username === mockUser && password === mockPassword) {
       setMessage('Login realizado com sucesso!');
